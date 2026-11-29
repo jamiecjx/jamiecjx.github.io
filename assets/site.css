@@ -1,0 +1,125 @@
+/* Static adaptation of the GitHub Pages Minimal theme (pages-themes/minimal). */
+:root {
+  color-scheme: light;
+  --paper: #fff;
+  --ink: #1d2635;
+  --muted: #505d6c;
+  --line: #dde3eb;
+  --link: #20559a;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #121923;
+    --ink: #edf1f6;
+    --muted: #b6c2d0;
+    --line: #334052;
+    --link: #94bfff;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.5 Arial, sans-serif;
+}
+
+h1, h2, h3, p, ul { margin: 0; }
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 0.18em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  padding: 0.5rem;
+  background: var(--paper);
+}
+.skip-link:focus { top: 0.5rem; }
+
+.wrapper { width: min(54rem, calc(100% - 3rem)); margin: 0 auto; }
+.nav-links, .profile-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+.nav-links { justify-content: flex-end; padding-top: 1.25rem; font-size: 0.9375rem; }
+.columns {
+  display: grid;
+  grid-template-columns: 11.5rem minmax(0, 1fr);
+  column-gap: clamp(2rem, 4.5vw, 3.5rem);
+}
+.profile { align-items: center; padding-block: 1.5rem 2rem; }
+.portrait { width: 100%; height: auto; display: block; }
+h1 {
+  margin-bottom: 0.55rem;
+  font-size: clamp(2.4rem, 4vw, 3rem);
+  line-height: 1.08;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+.bio { font-size: 1.0625rem; max-width: 62ch; }
+.email { margin-block: 0.8rem 0.3rem; color: var(--muted); }
+.address {
+  margin-left: 0.25rem;
+  color: var(--ink);
+  font-family: "Latin Modern Mono", "Courier New", monospace;
+}
+
+.directory {
+  padding-block: 1.35rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 1rem;
+}
+h2 {
+  font-size: 1.375rem;
+  line-height: 1.2;
+  font-weight: 400;
+}
+.entries { list-style: none; padding: 0; }
+.entries li + li { margin-top: 0.9rem; }
+h3 {
+  font-size: 1.0625rem;
+  line-height: 1.32;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.entries p, .entry p { font-size: 0.9375rem; color: var(--muted); }
+.entry figure { max-width: 30rem; margin: 1rem 0 0; }
+.entry figure img { display: block; width: 100%; height: auto; }
+.entry figcaption { margin-top: 0.35rem; color: var(--muted); font-size: 0.875rem; }
+h3 + p { margin-top: 0.125rem; }
+time { white-space: nowrap; }
+footer {
+  border-top: 1px solid var(--line);
+  padding-block: 1rem 1.75rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+@media screen and (max-width: 42rem) {
+  .wrapper { width: min(35rem, calc(100% - 2.25rem)); }
+  .nav-links { padding-top: 0.85rem; }
+  .profile {
+    grid-template-columns: minmax(0, 1fr) clamp(5rem, 21vw, 7rem);
+    grid-template-areas: "name portrait" "bio bio" "email email" "links links";
+    gap: 0 1rem;
+    padding-block: 1.1rem 1.45rem;
+  }
+  .introduction { display: contents; }
+  .portrait { grid-area: portrait; }
+  h1 { grid-area: name; margin: 0; }
+  .bio { grid-area: bio; margin-top: 0.9rem; }
+  .email { grid-area: email; }
+  .profile-links { grid-area: links; }
+  .directory { grid-template-columns: 1fr; gap: 0.6rem; padding-block: 1.1rem; }
+}
+
+@media print {
+  .wrapper { width: 100%; }
+  .nav-links, .skip-link, footer { display: none; }
+  .profile { grid-template-columns: 7rem 1fr; padding-block: 0 1rem; }
+  .directory { grid-template-columns: 7rem 1fr; padding-block: 0.75rem; }
+  .entries li { break-inside: avoid; }
+}

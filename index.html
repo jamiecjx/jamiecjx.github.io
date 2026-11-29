@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="James Chen's academic homepage. Mathematics PhD student at MIT working on random matrix theory, numerical linear algebra, spectral theory, and computational methods for PDEs.">
+  <title>James Chen  MIT Mathematics</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="wrapper">
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#papers">Papers</a>
+      <a href="#slides">Slides</a>
+      <a href="#software">Software</a>
+    </nav>
+
+    <main id="main">
+      <header class="profile columns">
+        <img class="portrait" src="assets/james-chen.webp" width="720" height="800" alt="James Chen">
+        <div class="introduction">
+          <h1>James Chen</h1>
+          <p class="bio">I am a 2nd year Mathematics PhD student at MIT who is interested in Random matrix theory, Numerical linear algebra, spectral theory, computational methods for PDEs.</p>
+          <p class="email">Email <span class="address">jchen163 at mit dot edu</span></p>
+          <div class="profile-links">
+            <a href="assets/james-chen-cv.pdf">Curriculum vitae</a>
+            <a href="https://www.linkedin.com/in/james-chen-040baa24a/">LinkedIn</a>
+            <a href="https://github.com/jamiecjx">GitHub</a>
+          </div>
+        </div>
+      </header>
+
+      <section class="directory columns" id="papers" aria-labelledby="papers-title">
+        <h2 id="papers-title">Papers</h2>
+        <ul class="entries">
+          <li>
+            <h3><a href="https://doi.org/10.1093/imanum/drag039">The Largest 5th Pivot May Be the Root of a 61st Degree Polynomial</a></h3>
+            <p>James Chen, Alan Edelman, and John Urschel</p>
+            <p><cite>IMA Journal of Numerical Analysis</cite>, 2026  <a href="https://arxiv.org/abs/2602.20390">arXiv</a></p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.1090/mcom/4159">Computing Inverses of Stieltjes Transforms of Probability Measures</a></h3>
+            <p>James Chen and Sheehan Olver</p>
+            <p><cite>Mathematics of Computation</cite>, 2026  <a href="https://arxiv.org/abs/2410.16178">arXiv</a></p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="directory columns" id="slides" aria-labelledby="slides-title">
+        <h2 id="slides-title">Slides</h2>
+        <ul class="entries">
+          <li>
+            <h3><a href="assets/noncomputability-in-numerical-analysis.pdf">Noncomputability in numerical analysis (and maybe ways to fix it)</a></h3>
+            <p>MIT SPAMS (Simple Person's Applied Math Seminar) <time datetime="2026-04-02">2 April 2026</time></p>
+          </li>
+          <li>
+            <h3><a href="slides05122024freeconvcam.pdf">Computing the eigenvalue distribution of sums of random matrices</a></h3>
+            <p>Part III Seminar Series, University of Cambridge  <time datetime="2024-12-05">5 December 2024</time></p>
+          </li>
+          <li>
+            <h3><a href="slides29112023numerics.pdf">Methods for Computing Free Convolutions</a></h3>
+            <p>Imperial–UCL Numerical Analysis Seminar  <time datetime="2023-11-29">29 November 2023</time></p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="directory columns" id="software" aria-labelledby="software-title">
+        <h2 id="software-title">Software</h2>
+        <div class="entry">
+          <h3><a href="https://github.com/dlfivefifty/NumericalFreeProbability.jl">NumericalFreeProbability.jl</a></h3>
+          <p>A Julia package for computing free convolutions which occur in the problem of finding the eigenvalues of sums of random matrices.</p>
+          <figure>
+            <img src="freeconv.png" width="600" height="447" alt="Overlaid curves widen and flatten, from two sharp peaks to a broad, nearly level center.">
+            <figcaption>Repeated free convolutions of a compactly measure with itself.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      Adapted from <a href="https://github.com/pages-themes/minimal">Minimal</a> by Steve Smith.
+    </footer>
+  </div>
+</body>
+</html>
